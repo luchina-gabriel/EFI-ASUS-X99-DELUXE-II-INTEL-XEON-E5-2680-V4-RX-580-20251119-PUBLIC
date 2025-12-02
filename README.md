@@ -1,5 +1,7 @@
 # Hackintosh, Asus X99 Deluxe II, Intel Xeon E5 2680 V4, AMD Radeon RX 6600 8Gb
 
+<img width="1988" height="1186" alt="Portfolio" src="https://github.com/user-attachments/assets/14721f62-c081-408b-8cb6-34fe4217e6c9" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Sequoia (15.7.2)
